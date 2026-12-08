@@ -29,6 +29,7 @@
 ###   4. Place the compass at D and draw another arc using a radius of 60 mm. Mark the intersection as C.
 
 ###   5. Connect B to C and D to C with straight lines to complete the construction.
+
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)
 
 ###   This value of VBA is used to decide the scale for the velocity diagram 
