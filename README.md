@@ -20,12 +20,15 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-###   1. Draw a horizontal line AD of length 120 mm. 
-###   2. At A, Draw a line AB of length 30 mm at an angle of 600 
-###   3. With B as centre, BC = AD = 120mm draw an arc 
-###   4. With D as centre, CD = 60 mm draw another arc 
-###   5. Join BC and DC 
+###   1. Draw a straight horizontal line AD with a length of 120 mm.
 
+###   2. From point A, draw an inclined line AB measuring 30 mm at an angle of 60°.
+
+###   3. Place the compass at B and draw an arc with a radius of 120 mm.
+
+###   4. Place the compass at D and draw another arc using a radius of 60 mm. Mark the intersection as C.
+
+5. Connect B to C and D to C with straight lines to complete the construction.
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)
 
 ###   This value of VBA is used to decide the scale for the velocity diagram 
